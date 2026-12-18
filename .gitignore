@@ -1,0 +1,24 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Generated assets
+output/
+*.zip
+
+# Photos and generated images stay private; only product-run examples belong in docs/examples/
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.mp4
+!docs/examples/*.jpg
+!docs/examples/*.png
